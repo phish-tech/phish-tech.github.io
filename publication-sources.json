@@ -4,14 +4,15 @@
   "papers": [
     {
       "authors": "Boyuan Gu, Shuaiqi Cheng",
-      "title": "The Neural-Wave Quick Escape Manual 2036: A Field Guide to Adversarial Living in the Era of \"Empathic\" AIoT",
+      "title": "A Field Guide to Adversarial Living in the Era of \"Empathic\" AIoT",
       "url": "https://doi.org/10.1145/3846067",
-      "venue": "ACM Interactions, 2026",
+      "venue": "ACM Interactions, 33(6), 34–37, 2026",
       "year": "2026",
       "date": "2026/11",
       "status": "published",
       "doi": "10.1145/3846067",
-      "status_source": "Owner confirmed formal publication in November 2026 and supplied DOI; volume, issue and pages not independently verified."
+      "status_source": "Crossref DOI metadata; the November date is the homepage news announcement.",
+      "published_online": "2026-10-27"
     },
     {
       "authors": "Shuaiqi Cheng, Jiahao Zhang, Boyuan Gu, Siyu You, Yuxi Chen, Haiying Xu, Zexin Lu, Huiyu Zhou, Xuming Hu",
@@ -136,5 +137,5 @@
       "date": "2024/7/12"
     }
   ],
-  "updated": "2026-10-31"
+  "updated": "2026-12-20"
 }
