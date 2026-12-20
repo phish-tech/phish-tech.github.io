@@ -164,10 +164,12 @@ html[lang='zh-CN'] .research-detail h3{font-family:'Microsoft YaHei','PingFang S
 @media(max-width:760px){.selected-papers .publication.has-figure{grid-template-columns:144px minmax(0,1fr)}.paper-figure{grid-column:2;max-width:290px}}
 @media(max-width:600px){.selected-papers .publication.has-figure{grid-template-columns:1fr}.paper-figure{grid-column:1;max-width:290px}}
 
-/* University marks above the homepage title. */
-.intro-marks{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:0 0 15px}
-.intro-mark{display:grid;place-items:center;width:46px;height:46px;border-radius:4px}
-.intro-mark img{display:block;width:100%;height:100%;object-fit:contain}
-.intro-mark.thu{overflow:hidden}.intro-mark.thu img{object-fit:cover}
-.intro-mark.glasgow{background:var(--blue);width:117px;padding:6px 9px}
-@media(max-width:600px){.intro-marks{order:0;margin:0;gap:10px}.intro-mark{width:40px;height:40px}.intro-mark.glasgow{width:104px}}
+/* Equal visible heights for the homepage university marks. */
+.intro-marks{--seal-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:0 0 15px}
+.intro-mark{display:grid;place-items:center;flex:none;width:var(--seal-height);height:var(--seal-height);border-radius:4px}
+.intro-mark img{display:block;width:var(--seal-height);height:var(--seal-height);object-fit:contain}
+.intro-mark.thu{overflow:hidden}
+.intro-mark.thu img{object-fit:cover;object-position:48% 50%;transform:scale(1.38)}
+.intro-mark.glasgow{background:var(--blue);width:auto;height:auto;padding:4px 7px}
+.intro-mark.glasgow img{width:auto;height:var(--seal-height)}
+@media(max-width:600px){.intro-marks{--seal-height:38px;order:0;margin:0;gap:10px}}
