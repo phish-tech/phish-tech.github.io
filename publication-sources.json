@@ -23,14 +23,15 @@
       "date": "2026/10/19"
     },
     {
-      "authors": "Siyu You, Boyuan Gu, Yanhui Yang, Shiyu Yu, Shisheng Guo",
-      "title": "DT4ECG: A dual-task learning framework for ECG-based human identity recognition and human activity detection",
-      "url": "https://arxiv.org/abs/2502.11023",
-      "venue": "Biomedical Physics & Engineering Express (accepted), 2026",
+      "authors": "Siyu You, Boyuan Gu, Yanhui Yang, Shuaiqi Cheng, Shiyu Yu, Shisheng Guo",
+      "title": "DT4ECG: a subject-aware ECG monitoring framework for joint user attribution and human activity recognition",
+      "url": "https://doi.org/10.1088/2057-1976/aebbc3",
+      "venue": "Biomedical Physics & Engineering Express, 12(6), 065017, 2026",
       "year": "2026",
-      "date": "2026/10",
-      "status": "accepted",
-      "status_source": "Owner confirmed acceptance in October 2026; existing arXiv retained as reading link."
+      "date": "2026/11/12",
+      "status": "published",
+      "status_source": "Crossref DOI metadata",
+      "doi": "10.1088/2057-1976/aebbc3"
     },
     {
       "authors": "Haiyang Sun, Boyuan Gu, Yongjie Liu",
@@ -67,10 +68,13 @@
     {
       "authors": "He Liu, Boyuan Gu, Shuaiqi Cheng, Haiyang Sun, Siyu You, Xuming Hu",
       "title": "PhysDox: Benchmarking LLMs on Physical Feasibility Auditing of Physiological Sensing Protocols",
-      "url": "https://arxiv.org/abs/2606.05003",
-      "venue": "Findings of EMNLP, 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.264/",
+      "venue": "Findings of EMNLP, 5539–5560, 2026",
       "year": "2026",
-      "date": "2026/6/3"
+      "date": "2026/6/3",
+      "doi": "10.18653/2026.findings-emnlp.264",
+      "status": "published",
+      "status_source": "ACL Anthology"
     },
     {
       "authors": "Xudong Zhao, Boyuan Gu",
