@@ -154,3 +154,12 @@ html[lang='zh-CN'] .research-detail h3{font-family:'Microsoft YaHei','PingFang S
 .footer-inner{align-items:center}.view-counter{display:inline-flex;align-items:center;opacity:.75;min-height:28px}.view-counter img{display:block;height:20px;max-width:140px}.view-counter:hover{opacity:1}
 @media(max-width:1000px){.header-inner nav{gap:9px 18px}}
 @media(max-width:600px){.header-inner nav{gap:6px 15px}.header-inner nav a{font-size:12px}.view-counter{align-self:flex-end;margin-top:-4px}html{scroll-padding-top:180px}}
+
+/* Selected Papers original figures. */
+.selected-papers .publication.has-figure{grid-template-columns:144px minmax(0,1fr) 220px;align-items:start}
+.paper-figure{min-width:0;margin:0;text-align:center}
+.paper-figure a{display:block;background:#fff;border:1px solid var(--rule,#d8e1ec);border-radius:6px;padding:8px}
+.paper-figure img{display:block;width:100%;height:auto;object-fit:contain}
+.paper-figure figcaption{color:var(--muted,#526477);font-size:11px;margin-top:5px}
+@media(max-width:760px){.selected-papers .publication.has-figure{grid-template-columns:144px minmax(0,1fr)}.paper-figure{grid-column:2;max-width:290px}}
+@media(max-width:600px){.selected-papers .publication.has-figure{grid-template-columns:1fr}.paper-figure{grid-column:1;max-width:290px}}
